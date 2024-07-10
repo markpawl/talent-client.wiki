@@ -1,0 +1,1 @@
+here are some notes on setting up MySQL database on a local Ubuntu development machine
